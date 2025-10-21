@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Advent_Calendar", "Advent_Calendar.csproj", "{603F9568-3D14-45E8-8AEA-6D1618123FE5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{603F9568-3D14-45E8-8AEA-6D1618123FE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{603F9568-3D14-45E8-8AEA-6D1618123FE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{603F9568-3D14-45E8-8AEA-6D1618123FE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{603F9568-3D14-45E8-8AEA-6D1618123FE5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2FA43B84-FFC4-4CA9-BB5E-BF39BB8E9801}
+	EndGlobalSection
+EndGlobal
